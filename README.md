@@ -68,7 +68,7 @@ Or manually:
 ```bash
 rclone ls azure:                                   # list Azure files
 rclone ls s3:<bucket-name>                         # S3 should be empty
-rclone copy azure: s3:<bucket-name> --progress     # copy
+rclone copy azure: s3: <bucket-name>  --s3-storage-class STANDARD --progress    # copy
 rclone check azure: s3:<bucket-name>               # expect: 0 differences found
 ```
 
