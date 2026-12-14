@@ -120,7 +120,4 @@ rm ~/.config/rclone/rclone.conf
 - **AWS**: empty and delete the S3 bucket. Delete the IAM access key, user, and policy.
 - **Azure**: delete the resource group. Remove the SAS token.
 
-## Next steps
 
-- Repeat with **AWS DataSync** (production approach).
-- Build the same setup with **Terraform**.
