@@ -1,0 +1,16 @@
+# Copy to ~/.config/rclone/rclone.conf and fill in the values.
+# NEVER commit the real file.
+
+[azure]
+type = azureblob
+account = <storage-account-name>
+sas_url = https://<storage-account-name>.blob.core.windows.net/<container-name>?<SAS-token>
+
+[s3]
+type = s3
+provider = AWS
+access_key_id = <AWS_ACCESS_KEY_ID>
+secret_access_key = <AWS_SECRET_ACCESS_KEY>
+region = ap-south-2
+# Needed: Azure access tier (Hot/Cool) is not a valid S3 storage class
+storage_class = STANDARD
