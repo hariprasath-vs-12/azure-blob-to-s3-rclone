@@ -1,0 +1,7 @@
+# Never commit secrets
+rclone.conf
+*.conf
+!rclone.conf.example
+.env
+*.pem
+*.key
